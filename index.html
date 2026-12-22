@@ -3,53 +3,142 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>TODOses</title>
-    <meta name="description" content="TODOses, independent mobile game studio.">
+    <title>TODOses · Scrawler, now on Google Play</title>
+    <meta name="description" content="TODOses is an independent mobile game studio. Scrawler, our auto-shooter for Android, is available now on Google Play.">
+    <link rel="canonical" href="https://todoses.dev/">
+    <link rel="icon" type="image/png" href="scrawler/icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TODOses">
+    <meta property="og:title" content="Scrawler, now on Google Play">
+    <meta property="og:description" content="Weapons fire on their own. Mark targets, pick talents, clear 415 maps.">
+    <meta property="og:url" content="https://todoses.dev/">
+    <meta property="og:image" content="https://todoses.dev/scrawler/feature.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Scrawler",
+        "operatingSystem": "ANDROID",
+        "applicationCategory": "GameApplication",
+        "description": "Weapons fire on their own. Mark targets, pick talents, clear 415 maps.",
+        "image": "https://todoses.dev/scrawler/icon.png",
+        "url": "https://todoses.dev/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.todoses.scrawler",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Organization", "name": "TODOses", "url": "https://todoses.dev/" }
+    }
+    </script>
     <style>
         :root {
-            --bg: #ffffff;
-            --fg: #1f2328;
-            --muted: #59636e;
-            --link: #0969da;
+            --bg: #14231c;
+            --panel: #1d3128;
+            --fg: #eef3ee;
+            --muted: #a9bcb0;
+            --accent: #f2b33d;
+            --accent-ink: #2a1a05;
+            --rule: #2f4a3d;
         }
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --bg: #0d1117;
-                --fg: #e6edf3;
-                --muted: #9198a1;
-                --link: #4493f8;
-            }
-        }
+        * { box-sizing: border-box; }
         body {
             margin: 0;
             background: var(--bg);
             color: var(--fg);
             font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
         }
+        a { color: var(--accent); }
         main {
-            max-width: 720px;
+            max-width: 760px;
             margin: 0 auto;
-            padding: 48px 16px 64px;
+            padding: 32px 16px 48px;
         }
-        h1 { font-size: 2.2em; line-height: 1.2; margin: 0 0 4px; }
-        h2 { font-size: 1.25em; margin: 2em 0 0.5em; }
-        a { color: var(--link); overflow-wrap: anywhere; }
-        .tagline { color: var(--muted); margin: 0; }
-        ul { padding-left: 1.2em; }
+        .studio {
+            margin: 0 0 24px;
+            font-size: 0.95em;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+        .card {
+            background: var(--panel);
+            border: 1px solid var(--rule);
+            border-radius: 16px;
+            overflow: hidden;
+        }
+        .card > img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 1024 / 500;
+        }
+        .card-body { padding: 24px; }
+        .title {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 12px;
+        }
+        .title img {
+            width: 72px;
+            height: 72px;
+            border-radius: 16px;
+            image-rendering: pixelated;
+            flex: none;
+        }
+        h1 { font-size: 2em; line-height: 1.1; margin: 0; }
+        .status {
+            display: inline-block;
+            margin-top: 6px;
+            padding: 2px 10px;
+            border-radius: 999px;
+            background: var(--accent);
+            color: var(--accent-ink);
+            font-size: 0.8em;
+            font-weight: 700;
+        }
+        .pitch { font-size: 1.15em; margin: 0 0 8px; }
+        .details { color: var(--muted); margin: 0 0 20px; }
+        .play { display: inline-block; }
+        /* The official badge has transparent padding; the negative margin aligns its visible edge with the text. */
+        .play img { display: block; width: 207px; height: auto; margin: -12px 0 -12px -13px; }
+        .links {
+            margin: 20px 0 0;
+            padding: 16px 0 0;
+            border-top: 1px solid var(--rule);
+            font-size: 0.95em;
+            color: var(--muted);
+        }
+        footer {
+            margin-top: 32px;
+            color: var(--muted);
+            font-size: 0.9em;
+        }
     </style>
 </head>
 <body>
 <main>
-    <h1>TODOses</h1>
-    <p class="tagline">Independent mobile games.</p>
+    <p class="studio">TODOses · independent mobile games</p>
 
-    <h2>Games</h2>
-    <ul>
-        <li><strong>Scrawler</strong> (Android) · <a href="/scrawler/privacy/">Privacy policy</a></li>
-    </ul>
+    <article class="card">
+        <img src="scrawler/feature.png" width="1024" height="500" alt="Scrawler logo next to its octopus mascot, over a blurred forest battle">
+        <div class="card-body">
+            <div class="title">
+                <img src="scrawler/icon.png" width="512" height="512" alt="Scrawler app icon">
+                <div>
+                    <h1>Scrawler</h1>
+                    <span class="status">Available now on Android</span>
+                </div>
+            </div>
+            <p class="pitch">Weapons fire on their own. Mark targets, pick talents, clear 415 maps.</p>
+            <p class="details">An auto-shooter for short sessions, played in portrait. Free to play, with nothing to buy: optional videos can double your run rewards.</p>
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.todoses.scrawler"><img src="scrawler/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a>
+            <p class="links"><a href="/scrawler/privacy/">Privacy policy</a></p>
+        </div>
+    </article>
 
-    <h2>Contact</h2>
-    <p><a href="mailto:todoses.scrawler@gmail.com">todoses.scrawler@gmail.com</a></p>
+    <footer>
+        Contact: <a href="mailto:todoses.scrawler@gmail.com">todoses.scrawler@gmail.com</a>
+    </footer>
 </main>
 </body>
 </html>
